@@ -64,7 +64,7 @@
     "eslint-plugin-security": "^1.7.1",
     "eth-gas-reporter": "^0.2.27",
     "fs-extra": "^11.1.1",
-    "glob": "^10.2.6",
+    "glob": "^14.0.6",
     "hardhat": "^2.14.0",
     "husky": "^8.0.3",
     "lint-staged": "^13.2.2",
